@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* กล่อง Counter */
+.counter-card {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ตัวเลข */
+#counter-display {
+    font-size: 64px;
+    color: #333;
+    margin: 0 0 20px 0;
+}
+
+/* กลุ่มปุ่ม */
+.btn-group {
+    display: flex;
+    gap: 12px;
+}
+
+/* ปุ่ม */
+#increment-btn, #decrement-btn {
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+/* ปุ่มเพิ่ม */
+#increment-btn {
+    background-color: #4caf50;
+}
+
+/* ปุ่มลด */
+#decrement-btn {
+    background-color: #f44336;
+}
+
+#increment-btn:hover, #decrement-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
